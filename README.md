@@ -1,6 +1,6 @@
 <img src="nuz-banner-mountain.svg" width="100%"/>
 <div align="left">
-  <h1>Iván Mejía (Nuz777)</h1>
+  <h1>Iván Mejía (ivandev23)</h1>
   <p style="font-size: 18px; max-width: 650px;">
     I consider myself a responsible, kind, and calm person. I really enjoy programming; I like seeing that what I can do can be useful to many people, and I very rarely give up.
   </p>
