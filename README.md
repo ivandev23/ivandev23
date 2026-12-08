@@ -1,7 +1,5 @@
 <img src="nuz-banner-mountain.svg" width="100%"/>
 <div align="left">
-  <h1>Iván Mejía (ivandev23)</h1>
-
 
 ## About Me
 
