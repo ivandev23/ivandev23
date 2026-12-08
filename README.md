@@ -27,7 +27,7 @@ I'm motivated by challenges that demand mental sharpness and flawless execution,
       <td align="left">Node.js, Python, JavaScript</td>
     </tr>
     <tr>
-      <td align="left"><img src="https://skillicons.dev/icons?i=ts" width="22" height="22" align="absmiddle" alt="TypeScript" />&nbsp; <strong>Frontend</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=angular" width="22" height="22" align="absmiddle" alt="Angular" />&nbsp; <strong>Frontend</strong></td>
       <td align="left">React, Next.js, Angular</td>
       <td align="left">Tailwind CSS, HTML, CSS</td>
     </tr>
