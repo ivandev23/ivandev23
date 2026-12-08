@@ -1,5 +1,4 @@
 <img src="nuz-banner-mountain.svg" width="100%"/>
-<div align="left">
 
 ## About Me
 
@@ -11,31 +10,14 @@ I'm motivated by challenges that demand mental sharpness and flawless execution,
 
 ---
 
-###  Tech Stack & Tools
+### Tech Stack & Tools
 
-#### **Backend & Databases**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,nodejs,express,nestjs,postgres,mysql,mongodb" alt="Backend Technologies" />
-  </a>
-</p>
-
-#### **Frontend**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,tailwind,bootstrap" alt="Frontend Technologies" />
-  </a>
-</p>
-
-#### **DevOps, Tools & Environments**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,git,github,linux,ubuntu,nginx,postman" alt="Tools & Environments" />
-  </a>
-</p>
-
----
-
+| Area | Main | Also use |
+| :--- | :--- | :--- |
+| **Backend** | C#, .NET, TypeScript | Node.js, Python, JavaScript |
+| **Frontend** | React, Next.js, Angular | Tailwind CSS, HTML, CSS |
+| **Databases** | PostgreSQL, MySQL | MongoDB, SQL |
+| **DevOps** | Docker, Linux, Azure | Git, Nginx, Postman |
 
 ---
 
