@@ -42,12 +42,12 @@ I'm motivated by challenges that demand mental sharpness and flawless execution,
 ##  GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nuz777&theme=github-dark-blue&hide_border=true" alt="Nuz777's GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com?user=ivandev23&theme=github-dark-blue&hide_border=true" alt="ivandev23's GitHub Stats"/>
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Nuz777's Top Languages" width="48%"/>
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Nuz777's Productive Time" width="48%"/>
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="ivandev23's Top Languages" width="48%"/>
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="ivandev23's Productive Time" width="48%"/>
 </p>
 
 
